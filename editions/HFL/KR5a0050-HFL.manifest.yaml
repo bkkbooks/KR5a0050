@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5a0050/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0050/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上說六甲直符保胎護命妙經
+  date: '2015-08-28 23:35:22.590223'
+  source:
+    repository: kanripo
+    path: KR5a0050
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0050_000-HFL.yaml, hash: 'sha256:f6f43bfa872cb3330c7d67c1bb09407a06f9ab4dadd7a29b1e77e5b8a319c3a3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0050_000-HFL.markers.yaml, hash: 'sha256:24d7aa44078f2abf9c5a58a8a65a7eab341ad087fc88ffc597dc0eaee1cceade'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0050_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1863
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:5e3acbcea3a7edb53368a0bb21a9f1b1c3531fe2d9cb680420285aa9a0592f72
